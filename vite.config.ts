@@ -20,7 +20,7 @@ function figmaAssetResolver() {
 }
 
 export default defineConfig({
-  base: '/MediCare_pharmacy/',
+  base: '/Pharmacy-Website-Wireframes/',
   plugins: [
     figmaAssetResolver(),
     // The React and Tailwind plugins are both required for Make, even if
