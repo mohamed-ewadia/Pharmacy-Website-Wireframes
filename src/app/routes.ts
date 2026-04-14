@@ -1,4 +1,4 @@
-import { createBrowserRouter } from 'react-router';
+import { createBrowserRouter } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { Home } from './pages/Home';
 import { Products } from './pages/Products';
@@ -27,4 +27,6 @@ export const router = createBrowserRouter([
     path: '/presentation',
     Component: Presentation
   }
-]);
+], {
+  basename: '/Pharmacy-Website-Wireframes'
+});

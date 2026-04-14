@@ -1,6 +1,6 @@
 import { Button } from '../components/Button';
 import { Card } from '../components/Card';
-import { Link } from 'react-router';
+import { Link } from 'react-router-dom';
 
 export function About() {
   const team = [
